@@ -11,7 +11,7 @@ The processor follows the basic instruction execution flow:
 
 ## Processor Datapath
 
-![Datapath](./datapath.png)
+![Datapath](./Datapath.png)
 
 
 ## Features
