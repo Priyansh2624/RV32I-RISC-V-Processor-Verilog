@@ -8,11 +8,11 @@ This project implements a simplified RV32I processor using synthesizable Verilog
 
 The processor follows the basic instruction execution flow:
 
-```
+
 ## Processor Datapath
 
 ![Datapath](./datapath.png)
-```
+
 
 ## Features
 
