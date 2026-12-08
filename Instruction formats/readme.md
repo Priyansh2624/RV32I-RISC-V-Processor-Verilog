@@ -527,8 +527,4 @@ Common RV32I opcodes:
 ---
 
 
-B → split immediate | rs2 | rs1 | funct3 | split immediate | opcode
-U → imm[31:12] | rd | opcode
-J → split immediate | rd | opcode
-```
 
