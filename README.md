@@ -8,44 +8,10 @@ This project implements a simplified RV32I processor using synthesizable Verilog
 
 The processor follows the basic instruction execution flow:
 
-```text
-        ┌─────────────┐
-        │ Program     │
-        │ Counter     │
-        └──────┬──────┘
-               │
-               ▼
-        ┌─────────────┐
-        │ Instruction │
-        │   Memory    │
-        └──────┬──────┘
-               │
-               ▼
-        ┌─────────────┐
-        │ Instruction │
-        │   Decode    │
-        └──────┬──────┘
-               │
-       ┌───────┴────────┐
-       ▼                ▼
- ┌───────────┐    ┌─────────────┐
- │ Register  │    │ Immediate   │
- │   File    │    │ Generator   │
- └─────┬─────┘    └──────┬──────┘
-       │                 │
-       └────────┬────────┘
-                ▼
-         ┌────────────┐
-         │    ALU     │
-         └─────┬──────┘
-               │
-        ┌──────┴───────┐
-        ▼              ▼
-   ┌─────────┐   ┌─────────────┐
-   │   Data  │   │ Write Back  │
-   │  Memory  │   │ / Register  │
-   └─────────┘   │    File     │
-                 └─────────────┘
+```
+## Processor Datapath
+
+![Datapath](./datapath.png)
 ```
 
 ## Features
